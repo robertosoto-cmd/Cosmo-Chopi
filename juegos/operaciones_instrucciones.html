@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Operaciones - Instrucciones</title>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/instrucciones.css">
+</head>
+<body>
+
+<div class="instrucciones-wrapper">
+    <div class="instrucciones-contenido">
+
+        <!-- VIDEO 1: INSTRUCCIONES (EN BUCLE) -->
+        <video
+            id="videoInstr"
+            class="video-instrucciones"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+            <source src="../assets/videos/operaciones_instrucciones.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+
+        <!-- VIDEO 2: PANTALLA CONTADOR (solo al continuar) -->
+        <video
+            id="videoContador"
+            class="video-contador oculto"
+            playsinline
+        >
+            <source src="../assets/videos/pantalla_contador.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+
+        <!-- ÚNICO BOTÓN: CONTINUAR -->
+        <div id="botonesInstr" class="botones-instrucciones">
+            <button id="btnContinuar" class="btn-instruccion btn-continuar">
+                Continuar
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const videoInstr    = document.getElementById("videoInstr");
+    const videoContador = document.getElementById("videoContador");
+    const botonesInstr  = document.getElementById("botonesInstr");
+    const btnContinuar  = document.getElementById("btnContinuar");
+
+    // El video 1 se reproduce en loop hasta que el usuario pulse Continuar
+    btnContinuar.addEventListener("click", () => {
+        // Ocultamos video instrucciones + botón
+        videoInstr.pause();
+        videoInstr.classList.add("oculto");
+        botonesInstr.classList.add("oculto");
+
+        // Mostramos el contador
+        videoContador.classList.remove("oculto");
+        videoContador.currentTime = 0;
+        videoContador.play();
+    });
+
+    // Cuando termina el contador -> ir al juego de operaciones
+    videoContador.addEventListener("ended", () => {
+        window.location.href = "multiplicaciones.html";
+    });
+});
+</script>
+
+</body>
+</html>

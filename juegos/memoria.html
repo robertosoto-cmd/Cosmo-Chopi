@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego de Memoria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/juegos.css">
+</head>
+<body>
+
+<!-- AUDIO DEL JUEGO (autoplay sin botón, loop) -->
+<audio id="audioJuego" src="../assets/audio/audio_juego.mp3" autoplay loop></audio>
+
+<!-- VIDEO DE FONDO -->
+<div class="juego-video-fondo-wrapper">
+    <video class="juego-video-fondo" src="../assets/videos/fondo_juego_memoria.mp4" autoplay loop muted playsinline></video>
+    <div class="juego-video-capa"></div>
+</div>
+
+<div class="juego-layout">
+
+    <h1 class="juego-titulo">Juego de Memoria</h1>
+    <p class="juego-subtitulo">Encuentra las parejas iguales antes de que se acabe el tiempo.</p>
+
+    <!-- BARRA DE TIEMPO -->
+    <div id="barra-tiempo-container">
+        <div id="barra-tiempo"></div>
+    </div>
+
+    <!-- TABLERO -->
+    <div id="memoria-tablero"></div>
+
+    <!-- BOTONES ABAJO DEL TABLERO -->
+    <div class="juego-botones-container">
+        <button onclick="volverAlMenu()" class="juego-boton juego-boton-secundario">Volver al menú</button>
+    </div>
+
+</div>
+
+<!-- MENSAJE FINAL (victoria) -->
+<div id="memoria-mensaje-final" class="memoria-mensaje-oculto">
+    <div class="memoria-mensaje-contenido">
+        <h2>¡Juego completado!</h2>
+        <p>Intentos en la última fase: <span id="mem-final-intentos"></span></p>
+
+        <button id="mem-boton-jugar-otra" class="juego-boton juego-boton-primario">Reiniciar juego</button>
+        <button onclick="volverAlMenu()" class="juego-boton juego-boton-secundario">Volver al menú</button>
+    </div>
+</div>
+
+<!-- MENSAJE DE TIEMPO AGOTADO -->
+<div id="memoria-tiempo-final" class="memoria-mensaje-oculto">
+    <div class="memoria-mensaje-contenido">
+        <h2>⏳ ¡Se acabó el tiempo!</h2>
+        <p>No lograste completar la fase a tiempo.</p>
+
+        <button id="mem-boton-reintentar-juego" class="juego-boton juego-boton-primario">Reiniciar juego</button>
+        <button onclick="volverAlMenu()" class="juego-boton juego-boton-secundario">Volver al menú</button>
+    </div>
+</div>
+
+<script>
+function volverAlMenu() {
+    window.location.href = '../menu_profesor.html';
+}
+</script>
+
+<script src="../assets/js/memoria.js"></script>
+
+</body>
+</html>

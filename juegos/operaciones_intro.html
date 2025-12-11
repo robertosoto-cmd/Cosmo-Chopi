@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Intro - Juego de Matemáticas</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/intro_juego.css">
+</head>
+<body>
+
+<div class="intro-juego-contenedor">
+
+    <div class="intro-juego-video-wrapper">
+        <video
+            id="videoOperaciones"
+            class="intro-juego-video"
+            src="../assets/videos/operaciones_didactico.mp4"
+            autoplay
+            controls
+            playsinline
+        ></video>
+    </div>
+
+    <section class="intro-juego-panel">
+        <h1 class="intro-juego-titulo">Juego de Matemáticas</h1>
+        <p class="intro-juego-texto">
+            En este juego, los estudiantes resolverán ejercicios básicos de
+            multiplicaciones. Usa este video para introducir el
+            contexto de la actividad y animar a los niños antes de jugar.
+        </p>
+
+        <div class="intro-juego-controles">
+            <button class="intro-juego-boton boton-omitir" onclick="volverAlMenu()">
+                Volver al menú
+            </button>
+            <button class="intro-juego-boton boton-continuar" onclick="irAInstrucciones()">
+                Continuar
+            </button>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    function volverAlMenu() {
+        window.location.href = '../menu_profesor.html';
+    }
+
+    function irAInstrucciones() {
+        // Luego crearemos operaciones_instrucciones.html
+        window.location.href = 'operaciones_instrucciones.html';
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<?php session_start(); ?>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego del Cohete - Conectores lógicos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/cohete.css">
+</head>
+<body>
+
+<!-- AUDIO DEL JUEGO -->
+<audio id="audioJuego" src="../assets/audio/audio_juego.mp3" autoplay loop></audio>
+
+<div class="cohete-wrapper">
+
+    <!-- VIDEO DE FONDO -->
+    <video class="video-fondo" autoplay muted loop playsinline>
+        <source src="../assets/videos/fondo_cohete.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+    </video>
+
+    <!-- CAPA DEL JUEGO -->
+    <div class="capa-juego">
+
+        <!-- PANEL SUPERIOR -->
+        <header class="panel-oracion">
+            <div class="burbuja-oracion">
+                <p class="texto-oracion">
+                    <span id="parteAntes">Choppi activó la mira</span>
+                    <span class="texto-conector-vacio">___</span>
+                    <span id="parteDespues">el láser para destruir la roca.</span>
+                </p>
+            </div>
+            <p class="texto-instruccion">Dispara al meteorito con el conector correcto.</p>
+        </header>
+
+        <!-- ZONA DE JUEGO -->
+        <main class="zona-juego">
+
+            <div class="columna-cohete">
+                <div class="cohete-contenedor">
+                    <img src="../assets/img/cohete/cohete.gif" class="cohete-img">
+                </div>
+            </div>
+
+            <div class="columna-espacio">
+                <div class="carriles-meteoritos">
+                    <div class="carril" data-carril="0"></div>
+                    <div class="carril" data-carril="1"></div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- HUD INFERIOR -->
+        <div class="hud-inferior">
+            <div class="puntos-hud">
+                Puntos: <span id="puntosValor">0</span>
+            </div>
+            <div class="vidas">
+                <span class="corazon" data-vida="1">♥</span>
+                <span class="corazon" data-vida="2">♥</span>
+                <span class="corazon" data-vida="3">♥</span>
+            </div>
+        </div>
+
+        <!-- CONTROLES -->
+        <footer class="panel-controles">
+            <div class="ayuda-controles">
+                <div class="item-control"><span class="tecla">▲</span> Subir</div>
+                <div class="item-control"><span class="tecla">▼</span> Bajar</div>
+                <div class="item-control"><span class="tecla">Espacio</span> Disparar</div>
+            </div>
+        </footer>
+
+        <!-- MODAL GAME OVER -->
+        <div id="modalGameOver" class="modal-juego oculto">
+            <div class="modal-contenido">
+                <h2 id="tituloGameOver">¡Buen trabajo!</h2>
+                <p id="textoGameOver">Completaste todas las oraciones.</p>
+                <div class="modal-botones">
+                    <button id="btnReintentar">Jugar de nuevo</button>
+                    <button id="btnMenu">Volver al menú</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../assets/js/cohete.js"></script>
+
+</body>
+</html>

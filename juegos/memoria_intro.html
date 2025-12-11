@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Intro - Juego de Memoria</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/intro_juego.css">
+</head>
+<body>
+
+<div class="intro-juego-contenedor">
+
+    <div class="intro-juego-video-wrapper">
+        <video
+            id="videoMemoria"
+            class="intro-juego-video"
+            src="../assets/videos/memoria_didactico.mp4"
+            autoplay
+            controls
+            playsinline
+        ></video>
+    </div>
+
+    <section class="intro-juego-panel">
+        <h1 class="intro-juego-titulo">Juego de Memoria</h1>
+        <p class="intro-juego-texto">
+            Este video introduce el juego de memoria, donde los estudiantes
+            deben emparejar cartas con imágenes iguales. Puedes proyectarlo
+            antes de empezar para explicar el objetivo y la dinámica del juego.
+        </p>
+
+        <div class="intro-juego-controles">
+            <button class="intro-juego-boton boton-omitir" onclick="volverAlMenu()">
+                Volver al menú
+            </button>
+            <button class="intro-juego-boton boton-continuar" onclick="irAInstrucciones()">
+                Continuar
+            </button>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    function volverAlMenu() {
+        window.location.href = '../menu_profesor.html';
+    }
+
+    function irAInstrucciones() {
+        // Luego crearemos memoria_instrucciones.html
+        window.location.href = 'memoria_instrucciones.html';
+    }
+</script>
+
+</body>
+</html>

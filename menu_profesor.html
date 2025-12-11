@@ -1,0 +1,85 @@
+<?html
+// menu_profesor.html
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú de Actividades - Laboratorio PC</title>
+
+    <!-- Tipografías del diseño -->
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/menu.css">
+</head>
+<body>
+
+<div class="menu-contenedor">
+
+    <!-- Video de fondo del menú -->
+    <video
+        class="menu-fondo-video"
+        src="assets/videos/menu_fondo.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+    ></video>
+
+    <!-- Capa para oscurecer un poco y dar contraste -->
+    <div class="menu-capa-oscura"></div>
+
+    <!-- Encabezado -->
+    <header class="menu-encabezado">
+        <h1 class="menu-titulo">Cosmo de Choppi </h1>
+        <p class="menu-subtitulo">
+            5to De Básica.
+        </p>
+    </header>
+
+    <!-- Planetas / juegos -->
+    <main class="menu-planetas">
+
+        <!-- Planeta 1: Matemáticas (TIERRA) -->
+<button class="planeta-boton" onclick="location.href='juegos/operaciones_intro.html'">
+    <img
+        src="assets/img/planetas/tierra.gif"
+        alt="Juego de operaciones matemáticas"
+        class="planeta-img"
+    >
+    <span class="planeta-texto">Matemáticas</span>
+</button>
+
+        <!-- Planeta 2: Conectores lógicos (OVNI) -->
+<button class="planeta-boton" onclick="location.href='juegos/cohete_intro.html'">
+    <img
+        src="assets/img/planetas/ovni.gif"
+        alt="Juego del cohete - conectores lógicos"
+        class="planeta-img"
+    >
+    <span class="planeta-texto">Conectores lógicos</span>
+</button>
+
+       <!-- Planeta 3: Memoria (LUNA) -->
+<button class="planeta-boton" onclick="location.href='juegos/memoria_intro.html'">
+    <img
+        src="assets/img/planetas/luna.gif"
+        alt="Juego de memoria"
+        class="planeta-img"
+    >
+    <span class="planeta-texto">Memoria</span>
+</button>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="menu-pie">
+        <small>
+            Pensado para estudiantes de 5.º de básica · Interfaz clara y guiada.
+        </small>
+    </footer>
+
+</div>
+
+</body>
+</html>

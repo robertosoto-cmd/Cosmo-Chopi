@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego de Multiplicaciones</title>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600&family=Anybody:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/multiplicaciones.css">
+</head>
+<body>
+
+<!-- AUDIO DEL JUEGO -->
+<audio id="audioJuego" src="../assets/audio/audio_juego.mp3" autoplay loop></audio>
+
+<div class="contenedor-juego">
+
+    <!-- CONTENEDOR DE LA BODEGA / MÁQUINA -->
+    <div class="bodega-contenedor">
+        <img src="../assets/img/multiplicaciones/fondo_bodega.png" class="fondo-bodega">
+
+        <!-- PANTALLA SUPERIOR (DISPLAY DE LA MULTIPLICACIÓN) -->
+        <div class="display-multiplicacion">
+            <span id="texto-multiplicacion">8 × 9</span>
+        </div>
+
+        <!-- BARRA DE TIEMPO DEBAJO DEL DISPLAY -->
+        <div class="barra-tiempo-contenedor">
+            <div class="barra-tiempo-fondo">
+                <div id="barra-tiempo" class="barra-tiempo"></div>
+            </div>
+        </div>
+
+        <!-- SLOTS -->
+        <div class="slots-superiores">
+            <div class="slot" id="slot1"></div>
+            <div class="slot" id="slot2"></div>
+            <div class="slot" id="slot3"></div>
+            <div class="slot" id="slot4"></div>
+        </div>
+
+        <!-- BARRILES -->
+        <div class="contenedor-barriles">
+
+            <div class="barril">
+                <img src="../assets/img/multiplicaciones/barril.png" class="barril-img">
+                <div class="barril-interior">
+                    <img src="../assets/img/multiplicaciones/interior_barril.png" class="barril-interior-img">
+                    <img src="../assets/img/multiplicaciones/cristal.png" class="barril-cristal">
+                    <span class="barril-numero">12</span>
+                </div>
+            </div>
+
+            <div class="barril">
+                <img src="../assets/img/multiplicaciones/barril.png" class="barril-img">
+                <div class="barril-interior">
+                    <img src="../assets/img/multiplicaciones/interior_barril.png" class="barril-interior-img">
+                    <img src="../assets/img/multiplicaciones/cristal.png" class="barril-cristal">
+                    <span class="barril-numero">72</span>
+                </div>
+            </div>
+
+            <div class="barril">
+                <img src="../assets/img/multiplicaciones/barril.png" class="barril-img">
+                <div class="barril-interior">
+                    <img src="../assets/img/multiplicaciones/interior_barril.png" class="barril-interior-img">
+                    <img src="../assets/img/multiplicaciones/cristal.png" class="barril-cristal">
+                    <span class="barril-numero">40</span>
+                </div>
+            </div>
+
+            <div class="barril">
+                <img src="../assets/img/multiplicaciones/barril.png" class="barril-img">
+                <div class="barril-interior">
+                    <img src="../assets/img/multiplicaciones/interior_barril.png" class="barril-interior-img">
+                    <img src="../assets/img/multiplicaciones/cristal.png" class="barril-cristal">
+                    <span class="barril-numero">15</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MODAL FIN DE JUEGO -->
+<div id="modalFin" class="modal-fin">
+    <div class="modal-fin-contenido">
+        <h2 id="modalTitulo">Título</h2>
+        <p id="modalMensaje">Mensaje</p>
+        <div class="modal-fin-botones">
+            <button id="btnReintentar" class="btn-modal btn-reintentar">Reintentar</button>
+            <button id="btnVolverMenu" class="btn-modal btn-volver">Volver al menú</button>
+        </div>
+    </div>
+</div>
+
+<script src="../assets/js/multiplicaciones.js"></script>
+
+</body>
+</html>
